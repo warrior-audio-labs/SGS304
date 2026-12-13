@@ -1,0 +1,26 @@
+{
+  "slug": "SGS304",
+  "name": "SGS 304",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS304",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS304",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS304",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS304",
+      "name": "SGS 304",
+      "description": "Quad Sequential Voltage Source \u2014 four independent 50-stage sequencers with loop markers, in the Buchla 251e manner, accessible for RackAccess.",
+      "tags": [
+        "Sequencer",
+        "Utility"
+      ]
+    }
+  ]
+}

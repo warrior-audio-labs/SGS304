@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f1f1f"/>
+<rect x="5" y="5" width="410" height="370" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="210" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">SGS 304</text>
+<text x="210" y="29" fill="#b0b0b0" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle">Quad Sequential Voltage Source</text>
+<text x="35" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Edit Seq</text>
+<text x="105" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Edit Stage</text>
+<text x="175" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Tempo</text>
+<text x="245" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Progress</text>
+<text x="315" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Init Delay</text>
+<text x="385" y="36" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Sync Next</text>
+<text x="35" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Reverse</text>
+<text x="105" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Interval</text>
+<text x="175" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Dotted</text>
+<text x="245" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Triplet</text>
+<text x="315" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Gate</text>
+<text x="385" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Stage CV</text>
+<text x="35" y="164" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Cents</text>
+<text x="105" y="164" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Marker</text>
+<text x="175" y="164" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Count</text>
+<text x="245" y="164" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">End/Cycle</text>
+<text x="35" y="224" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Master</text>
+<text x="105" y="224" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Master Att</text>
+<text x="175" y="224" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Master CV</text>
+<text x="245" y="224" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Clock</text>
+<text x="30" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Run A</text>
+<text x="56" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Run B</text>
+<text x="30" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Run C</text>
+<text x="82" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Run D</text>
+<text x="82" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Start A</text>
+<text x="125" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Pulse A</text>
+<text x="151" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Stop A</text>
+<text x="125" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">CV A</text>
+<text x="177" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Start B</text>
+<text x="177" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Pulse B</text>
+<text x="220" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Stop B</text>
+<text x="246" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">CV B</text>
+<text x="220" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Start C</text>
+<text x="272" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Pulse C</text>
+<text x="272" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Stop C</text>
+<text x="315" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">CV C</text>
+<text x="341" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Start D</text>
+<text x="315" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Pulse D</text>
+<text x="367" y="268" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">Stop D</text>
+<text x="367" y="304" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="6" font-weight="normal" text-anchor="middle">CV D</text>
+</svg>
